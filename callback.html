@@ -1,6 +1,6 @@
-<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Autorización de TikTok</title><style>body{font-family:system-ui,sans-serif;max-width:760px;margin:40px auto;padding:0 20px;line-height:1.6;color:#1E2433}h1{color:#2B3A55}a{color:#0a7c84} code{display:block;padding:14px;background:#F4EFE6;border:2px solid #1E2433;border-radius:10px;word-break:break-all}</style></head><body>
-<h1>Autorización de TikTok</h1>
-<p id="msg">Copia este código y pégaselo a Claude Code:</p>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>TikTok authorization</title><style>body{font-family:system-ui,sans-serif;max-width:760px;margin:40px auto;padding:0 20px;line-height:1.6;color:#1E2433}h1{color:#2B3A55}a{color:#0a7c84} code{display:block;padding:14px;background:#F4EFE6;border:2px solid #1E2433;border-radius:10px;word-break:break-all}</style></head><body>
+<h1>TikTok authorization</h1>
+<p id="msg">Copy this code into the publisher:</p>
 <code id="code">—</code>
 <script>
 const q=new URLSearchParams(location.search);
@@ -9,6 +9,6 @@ if(q.get("code")&&/^http:\/\/(localhost|127\.0\.0\.1|192\.168\.\d+\.\d+|10\.\d+\
   document.getElementById("msg").textContent="Returning to the publisher…";
   location.replace(st+"?code="+encodeURIComponent(q.get("code")));
 }else if(q.get("code")){document.getElementById("code").textContent=q.get("code");}
-else{document.getElementById("msg").textContent="No ha llegado ningún código. "+(q.get("error_description")||q.get("error")||"");}
+else{document.getElementById("msg").textContent="No code received. "+(q.get("error_description")||q.get("error")||"");}
 </script>
 </body></html>
